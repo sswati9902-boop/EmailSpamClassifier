@@ -1,6 +1,6 @@
 # Spam Email/SMS Classifier 📧
 
-Python + Machine Learning project to detect spam messages.
+Python + Machine Learning project to detect spam messages.its check messages as Spam or Not Spam using Python.
 
 ##  Features
 - Terminal version with live user input
@@ -23,5 +23,6 @@ Python + Machine Learning project to detect spam messages.
    Run terminal version:python spam_classifier.py
    Run GUI Version: python spam_gui.py
    
-   ## Dataset
-   uses sms Spam Collection dataset from uci.
+
+   ## Dataset SMS Spam Collection
+    v.1-5574 messages from UCI Repository
